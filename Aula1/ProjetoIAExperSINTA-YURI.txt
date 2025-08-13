@@ -1,0 +1,96 @@
+--------------------------------------------------------------------------------
+CÓDIGOS INTERNOS DE BASE DE CONHECIMENTO
+SOBRE O SISTEMA ESPECIALISTA
+  -- Nome:    adawdada
+  -- Autores: agawgagag
+  -- Resumo:
+     awdawaga
+
+SOBRE OS ARQUIVOS
+  Arquivo original: C:\Users\2412130171\Downloads\Aula1\ProjetoIAExperSINTA-YURI.bcm
+  O sistema não possui recursos de ajuda.
+--------------------------------------------------------------------------------
+
+Variáveis - CÓDIGO, NOME
+
+1, montante
+2, salario
+3, conta
+4, emprestimo
+
+Variáveis - NOME, CÓDIGO
+
+conta, 3
+emprestimo, 4
+montante, 1
+salario, 2
+
+Valores - CÓDIGO, NOME, CÓDIGO DA VARIÁVEL, POSIÇÃO
+
+1, alto, 1, 1
+2, medio, 1, 2
+3, baixo, 1, 3
+4, alto, 2, 1
+5, baixo, 2, 2
+6, sim, 3, 1
+7, nao, 3, 2
+8, sim, 4, 1
+9, nao, 4, 2
+
+Valores - NOME, CÓDIGO, CÓDIGO DA VARIÁVEL, POSIÇÃO
+
+alto, 1, 1, 1
+alto, 4, 2, 1
+baixo, 5, 2, 2
+baixo, 3, 1, 3
+medio, 2, 1, 2
+nao, 7, 3, 2
+nao, 9, 4, 2
+sim, 6, 3, 1
+sim, 8, 4, 1
+
+Valores - CÓDIGO DA VARIÁVEL, CÓDIGO, NOME, POSIÇÃO
+
+1, 3, baixo, 3
+1, 1, alto, 1
+1, 2, medio, 2
+2, 5, baixo, 2
+2, 4, alto, 1
+3, 7, nao, 2
+3, 6, sim, 1
+4, 9, nao, 2
+4, 8, sim, 1
+
+Regras - POSIÇÃO, NOME, CÓDIGO
+
+1, Regra n1, 1
+2, Regra n2, 2
+3, Regra n3, 3
+4, Regra n4, 4
+5, Regra n5, 5
+
+Regras - CÓDIGO, NOME, POSIÇÃO
+
+1, Regra n1, 1
+2, Regra n2, 2
+3, Regra n3, 3
+4, Regra n4, 4
+5, Regra n5, 5
+
+Regras - NOME, CÓDIGO, POSIÇÃO
+
+Regra n1, 1, 1
+Regra n2, 2, 2
+Regra n3, 3, 3
+Regra n4, 4, 4
+Regra n5, 5, 5
+
+--------------------------------------------------------------------------------
+Gerado com o Expert SINTA versão 1.1b
+(c) 1997 - Universidade Federal do Ceará
+           Laboratório de Inteligência Artificial
+           LIA/UFC
+
+           Utilize esses códigos na programação
+           de front-ends com a Expert SINTA VCL
+--------------------------------------------------------------------------------
